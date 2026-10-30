@@ -21,8 +21,9 @@ redirect_from:
 
 
 # 🔥 News
+- *2026.09*: &nbsp;🎉🎉 Our paper titled ["AeroManip-VLA: Scalable Vision-Language-Action Learning for Aerial Manipulation with RL-Generated Demonstrations"](https://arxiv.org/abs/2609.36915) is now on arXiv. Check out the [project page](https://ruihuangnus.github.io/AeroManip-VLA-page/) for demo videos of every task!
 - *2026.02*: &nbsp;🎉🎉 Our paper titled ["TransforMARS: Fault-Tolerant Self-Reconfiguration for Arbitrarily Shaped Modular Aerial Robot Systems"](https://arxiv.org/pdf/2509.14025) and ["AERO-MPPI: Anchor-Guided Ensemble Trajectory Optimization for Agile Mapless Drone Navigation"](https://arxiv.org/pdf/2509.17340) have been accepted by <strong>ICRA 2026</strong>. See you in Vienna, Austria!!
-- *2025.10*: &nbsp;🎉🎉 Our <strong>Modular Flyer</strong> team was awarded the <strong>Rising Star Award</strong> in Hangzhou in October 2025 by <strong>MEITUAN@IROS 2025</strong>.
+- *2025.10*: &nbsp;🎉🎉 Our <strong>Modular Flyer</strong> team was awarded the [<strong>Rising Star Award</strong>](https://cde.nus.edu.sg/ece/news/rising-star-award-in-the-low-altitude-economy-innovation-challenge/) in Hangzhou in October 2025 by <strong>MEITUAN@IROS 2025</strong>.
 - *2025.09*: &nbsp;🎉🎉 Our paper titled ["MARS2: Enabling Agile and Robust Flight in Modular Aerial Robot Systems"](https://nus-core.github.io/assets/standalone/MARS2/index.html) has been accepted by <strong>IROS Workshop 2025</strong>. We will participate in the [IROS Workshop on Challenges and Application Prospects for Reconfigurable Modular Robots](https://sites.google.com/view/reconfigurable-robots-workshop/home) in Hangzhou in October 2025, where we will present the latest progress of our MARS project.
 - *2025.08*: &nbsp;🎉🎉 We will participate in the [Workshop on Advanced Aerial Robotics](http://www.dragon.t.u-tokyo.ac.jp/all-events/workshop-aar-2025/) at the University of Tokyo in October 2025, where we will present the latest progress of our MARS project.
 - *2025.06*: &nbsp;🎉🎉 Our paper titled ["MARS-FTCP: Robust Fault-Tolerant Control and Agile Trajectory Planning for Modular Aerial Robot Systems"](https://arxiv.org/abs/2503.09351) has been accepted by <strong>IROS 2025</strong>. See you in Hangzhou, China! 
@@ -109,7 +110,7 @@ redirect_from:
     <a href="https://arxiv.org/abs/2503.09351">MARS-FTCP: Robust Fault-Tolerant Control and Agile Trajectory Planning for Modular Aerial Robot Systems</a> 2025 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)
     <br><strong>Rui Huang</strong>, Zhenyu Zhang, Siyu Tang, Zhiqian Cai, and Lin Zhao.
     <br>
-    <a href="https://github.com/RuiHuangNUS/MARS-FTCP"><img src="https://img.shields.io/github/stars/RuiHuangNUS/MARS-FTCC?style=social&label=Code+Stars" alt="GitHub Stars Badge"></a>
+    <a href="https://github.com/RuiHuangNUS/MARS-FTCP"><img src="https://img.shields.io/github/stars/RuiHuangNUS/MARS-FTCP?style=social&label=Code+Stars" alt="GitHub Stars Badge"></a>
     <a href="https://www.youtube.com/watch?v=H8Fmif7PbdM" target="_blank"><img src="https://img.shields.io/badge/Watch%20Video-Youtube-red?logo=youtube" alt="YouTube Video Badge"></a>
     <a href="https://www.bilibili.com/video/BV1vQuhzHEXj" target="_blank"><img src="https://img.shields.io/badge/观看-Bilibili-pink?logo=bilibili&logoColor=white" alt="Bilibili Badge"></a>
     <a href="https://www.bilibili.com/video/BV1Vx3BzgEKM" target="_blank"><img src="https://img.shields.io/badge/观看-Bilibili-pink?logo=bilibili&logoColor=white" alt="Bilibili Badge"></a>
@@ -144,6 +145,26 @@ redirect_from:
 
 # 📝 Under Review
 
+<!-- Under Review: AeroManip-VLA -->
+<div class='paper-box'>
+  <div class='paper-box-image'>
+    <div>
+      <div class="badge">arXiv 2026</div>
+      <img src='images/AeroManip-VLA.gif' alt="sym" width="100%">
+    </div>
+  </div>
+  <div class='paper-box-text'>
+    <a href="https://arxiv.org/abs/2609.36915">AeroManip-VLA: Scalable Vision-Language-Action Learning for Aerial Manipulation with RL-Generated Demonstrations</a> arXiv preprint, 2026.
+    <br><strong>Rui Huang</strong>, Yanlin Mu, Lidong Li, Yucong Wang, Zichen Yan, Lin Zhao.
+    <br>A GPU-parallel benchmark for aerial manipulation data generation and VLA policy evaluation, with 80K+ RL-generated demonstrations and no human teleoperation.
+    <br>
+    <a href="https://ruihuangnus.github.io/AeroManip-VLA-page/" target="_blank"><img src="https://img.shields.io/badge/Project-Page-e8862a?logo=googlechrome&logoColor=white" alt="Project Page Badge"></a>
+    <a href="https://github.com/RuiHuangNUS/AeroManip-VLA"><img src="https://img.shields.io/github/stars/RuiHuangNUS/AeroManip-VLA?style=social&label=Code+Stars" alt="GitHub Stars Badge"></a>
+    <a href="https://www.youtube.com/watch?v=1uljytfGFI4" target="_blank"><img src="https://img.shields.io/badge/Watch%20Video-Youtube-red?logo=youtube" alt="YouTube Video Badge"></a>
+    <a href="https://www.bilibili.com/video/BV18Qad6oEY7" target="_blank"><img src="https://img.shields.io/badge/观看-Bilibili-pink?logo=bilibili&logoColor=white" alt="Bilibili Badge"></a>
+  </div>
+</div>
+
 - [Stabilization of Nonlinear Systems with State-Dependent Representation: From Model-Based to Direct Data-Driven Control](https://arxiv.org/pdf/2510.16451)
 
 - [AION: Aerial Indoor Object-Goal Navigation Using Dual-Policy Reinforcement Learning](https://arxiv.org/pdf/2601.15614)
@@ -164,7 +185,7 @@ redirect_from:
 - *2025.04*	Singapore Amazing Flying Machine Competition Category E: Drone Swarm Search and Rescue, Judge’s Commendation Award.
 - *2023.08*	The 9th Graduate Future Flight Vehicle Innovation Competition in China, Second prize (Team leader)
 - *2023.06*	[Air Force Aviation Creative Challenge](https://news.qq.com/rain/a/20231103A01LI400) - First Prize (0.6%), Second prize
-- *2021.06* The 7rd AVIC Cup international UAV Innovation grand prix - runner-up
+- *2021.06* The 7th AVIC Cup international UAV Innovation grand prix - runner-up
 - *2021.05* National, international aircraft design challenge in China - Third Prize
 - *2020.08* [The 15th national university student intelligent vehicle competition in China](https://newsweb.nuaa.edu.cn/2020/0827/c738a213157/pagem.htm) - First Prize (First time our university has won the award, Team leader).
 
@@ -179,26 +200,6 @@ redirect_from:
 
 # 📖 Educations
 - *2025.01 - Present*, Ph.D in Electrical and Computer Engineering, National University of Singapore (NUS).
-
-# 💻 NUS Student Projects
-We are inviting students to join our project. If you are interested in these topics, feel free to contact me.
-
-- *2024.08 - 2025.05*, Modular Aerial Robot Systems (MARS) project
-
-  Related works:
-  
-  ICRA 2025: ["Robust Self-Reconfiguration for Fault-Tolerant Control of Modular Aerial Robot Systems."](https://arxiv.org/abs/2503.09376)
-  
-  IROS 2025: ["Robust Fault-Tolerant Control and Agile Trajectory Planning for Modular Aerial Robotic Systems."](https://arxiv.org/abs/2503.09351)
-
-  IROS Workshop 2025: ["MARS2: Enabling Agile and Robust Flight in Modular Aerial Robot Systems."](https://nus-core.github.io/assets/standalone/MARS2/index.html)
-
-  ICRA 2026: ["TransforMARS: Fault-Tolerant Self-Reconfiguration for Arbitrarily Shaped Modular Aerial Robot Systems."](https://arxiv.org/abs/2509.14025)
-
-  Under Review: ["Agile Modular Aerial Robot Load Transport with Arbitrary Configurations."](https://arxiv.org/)
-
-  Under Review: ["MARS-Dragonfly: Agile and Robust Flight Control of Modular Aerial Robot Systems"](https://arxiv.org/pdf/2604.05499)
-
 
 <h2 style="text-align: center; margin-top: 2rem;">🙌 Thanks for visiting!</h2>
 
