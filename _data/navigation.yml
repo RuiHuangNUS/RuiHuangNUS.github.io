@@ -6,6 +6,12 @@ main:
   - title: "News"
     url: "/#news"
 
+  - title: "Research"
+    url: "/#research"
+
+  - title: "Preprints"
+    url: "/#preprints"
+
   - title: "Publications"
     url: "/#publications"
 

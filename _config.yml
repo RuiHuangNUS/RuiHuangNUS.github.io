@@ -7,7 +7,7 @@
 
 # Site Settings
 title                    : "Rui Huang"
-description              : "Doctoral student at NUS ECE, focusing on robotics, embodied AI"
+description              : "PhD student at NUS ECE · Robot learning for embodied agents"
 
 # Optional link shown above your name on the homepage; delete these three lines to hide it
 highlight:
@@ -31,7 +31,7 @@ author:
   avatar           : "images/ruihuang.jpg"
   bio              : "National University of Singapore"
   location         : "Singapore"
-  interests        : ["Aerial robotics", "Embodied AI", "Vision-language-action models"]
+  interests        : ["Robot learning", "Vision-language-action models", "Reinforcement learning", "Sim-to-real", "Aerial robotics"]
   employer         :
   pubmed           : 
   googlescholar    : "https://scholar.google.com/citations?user=2K_0Vs8AAAAJ"

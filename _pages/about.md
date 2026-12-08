@@ -17,6 +17,8 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
+I work on **robot learning**: vision-language-action (VLA) models, reinforcement learning, and scalable simulation data generation, with a focus on getting learned policies to work on real robots. My background in agile and fault-tolerant control of aerial robots lets me take methods all the way from simulation to hardware.
+
 <!-- My research interest includes robotics and XXX. I have published more than 100 papers at the top international AI conferences with total <a href='https://scholar.google.com/citations?user=DhtAFkwAAAAJ'>google scholar citations <strong><span id='total_cit'>260000+</span></strong></a> (You can also use google scholar badge <a href='https://scholar.google.com/citations?user=DhtAFkwAAAAJ'><img src="https://img.shields.io/endpoint?url={{ url | url_encode }}&logo=Google%20Scholar&labelColor=f6f6f6&color=9cf&style=flat&label=citations"></a>). -->
 
 
@@ -33,12 +35,62 @@ redirect_from:
 - *2025.01* I’m happy to share that I’ve started my Doctor of Philosophy - PhD at National University of Singapore!
 {: .timeline}
 
+# Research
+
+<div class="research-grid">
+  <div class="research-card">
+    <div class="research-icon"><i class="fas fa-robot" aria-hidden="true"></i></div>
+    <h3>VLA models &amp; scalable robot data</h3>
+    <p>GPU-parallel simulation and RL-generated demonstrations for training and evaluating vision-language-action policies.</p>
+    <p class="research-works"><a href="#paper-aeromanip-vla">AeroManip-VLA</a></p>
+  </div>
+  <div class="research-card">
+    <div class="research-icon"><i class="fas fa-route" aria-hidden="true"></i></div>
+    <h3>Reinforcement learning for embodied navigation</h3>
+    <p>Vision-based object-goal, image-goal and safety-aware navigation for drones, trained in simulation and deployed onboard.</p>
+    <p class="research-works"><a href="#paper-aion">AION</a> · <a href="#paper-sign">SIGN</a> · <a href="#paper-omni-ign">Omni-IGN</a></p>
+  </div>
+  <div class="research-card">
+    <div class="research-icon"><i class="fas fa-helicopter" aria-hidden="true"></i></div>
+    <h3>Agile &amp; robust control on real robots</h3>
+    <p>Fault-tolerant control, self-reconfiguration and agile planning for modular aerial robots, validated in real-world flight.</p>
+    <p class="research-works"><a href="#paper-transformars">TransforMARS</a> · <a href="#paper-mars-ftcp">MARS-FTCP</a> · <a href="#paper-mars2">MARS2</a> · <a href="#paper-mars-dragonfly">MARS-Dragonfly</a></p>
+  </div>
+</div>
+
+# Preprints
+
+<!-- Under Review: AeroManip-VLA -->
+<div class='paper-box' id='paper-aeromanip-vla'>
+  <div class='paper-box-image'>
+    <div>
+      <div class="badge">arXiv 2026</div>
+      <video src='images/media/AeroManip-VLA.mp4' poster='images/media/AeroManip-VLA.jpg' aria-label="AeroManip-VLA demo video" autoplay loop muted playsinline></video>
+    </div>
+  </div>
+  <div class='paper-box-text'>
+    <a href="https://arxiv.org/abs/2609.36915">AeroManip-VLA: Scalable Vision-Language-Action Learning for Aerial Manipulation with RL-Generated Demonstrations</a> arXiv preprint, 2026.
+    <br><strong>Rui Huang</strong>, Yanlin Mu, Lidong Li, Yucong Wang, Zichen Yan, Lin Zhao.
+    <br>A GPU-parallel benchmark for aerial manipulation data generation and VLA policy evaluation, with 80K+ RL-generated demonstrations and no human teleoperation.
+    <br>
+    <a href="https://ruihuangnus.github.io/AeroManip-VLA-page/" target="_blank"><img src="https://img.shields.io/badge/Project-Page-e8862a?logo=googlechrome&logoColor=white" alt="Project Page Badge"></a>
+    <a href="https://github.com/RuiHuangNUS/AeroManip-VLA"><img src="https://img.shields.io/github/stars/RuiHuangNUS/AeroManip-VLA?style=social&label=Code+Stars" alt="GitHub Stars Badge"></a>
+    <a href="https://www.youtube.com/watch?v=1uljytfGFI4" target="_blank"><img src="https://img.shields.io/badge/Watch%20Video-Youtube-red?logo=youtube" alt="YouTube Video Badge"></a>
+    <a href="https://www.bilibili.com/video/BV18Qad6oEY7" target="_blank"><img src="https://img.shields.io/badge/观看-Bilibili-pink?logo=bilibili&logoColor=white" alt="Bilibili Badge"></a>
+  </div>
+</div>
+
+- {: #paper-omni-ign} [Omni-IGN: Onboard Image-Goal Navigation for Drones with Omnidirectional Vision](https://arxiv.org/abs/2610.36968)
+- {: #paper-mars-dragonfly} [MARS-Dragonfly: Agile and Robust Flight Control of Modular Aerial Robot Systems](https://arxiv.org/pdf/2604.05499)
+- Many Modules, One Virtual Quadrotor: Load-Aware Predictive Control for Agile Transport
+- [Stabilization of Nonlinear Systems with State-Dependent Representation: From Model-Based to Direct Data-Driven Control](https://arxiv.org/pdf/2510.16451)
+
 # Publications
 
 ## First-Author Papers
 
 <!-- Paper 6: ICRA2026 -->
-<div class='paper-box'>
+<div class='paper-box' id='paper-transformars'>
   <div class='paper-box-image'>
     <div>
       <div class="badge">ICRA 2026</div>
@@ -52,7 +104,7 @@ redirect_from:
 </div>
 
 <!-- Paper 4: IROS2025 Workshop -->
-<div class='paper-box'>
+<div class='paper-box' id='paper-mars2'>
   <div class='paper-box-image'>
     <div>
       <div class="badge">IROS Workshop 2025</div>
@@ -66,7 +118,7 @@ redirect_from:
 </div>
 
 <!-- Paper 3: IROS2025 -->
-<div class='paper-box'>
+<div class='paper-box' id='paper-mars-ftcp'>
   <div class='paper-box-image'>
     <div>
       <div class="badge">IROS 2025</div>
@@ -105,7 +157,7 @@ redirect_from:
 ## Co-Authored Papers
 
 <!-- Paper 7: IROS2026 -->
-<div class='paper-box'>
+<div class='paper-box' id='paper-aion'>
   <div class='paper-box-image'>
     <div>
       <div class="badge">IROS 2026</div>
@@ -141,7 +193,7 @@ redirect_from:
 </div>
 
 <!-- Paper 4: RAL -->
-<div class='paper-box'>
+<div class='paper-box' id='paper-sign'>
   <div class='paper-box-image'>
     <div>
       <div class="badge">RAL 2026</div>
@@ -157,35 +209,6 @@ redirect_from:
     <a href="https://www.bilibili.com/video/BV1gs69BTEKo" target="_blank"><img src="https://img.shields.io/badge/观看-Bilibili-pink?logo=bilibili&logoColor=white" alt="Bilibili Badge"></a>
   </div>
 </div>
-
-# Under Review
-
-<!-- Under Review: AeroManip-VLA -->
-<div class='paper-box'>
-  <div class='paper-box-image'>
-    <div>
-      <div class="badge">arXiv 2026</div>
-      <video src='images/media/AeroManip-VLA.mp4' poster='images/media/AeroManip-VLA.jpg' aria-label="AeroManip-VLA demo video" autoplay loop muted playsinline></video>
-    </div>
-  </div>
-  <div class='paper-box-text'>
-    <a href="https://arxiv.org/abs/2609.36915">AeroManip-VLA: Scalable Vision-Language-Action Learning for Aerial Manipulation with RL-Generated Demonstrations</a> arXiv preprint, 2026.
-    <br><strong>Rui Huang</strong>, Yanlin Mu, Lidong Li, Yucong Wang, Zichen Yan, Lin Zhao.
-    <br>A GPU-parallel benchmark for aerial manipulation data generation and VLA policy evaluation, with 80K+ RL-generated demonstrations and no human teleoperation.
-    <br>
-    <a href="https://ruihuangnus.github.io/AeroManip-VLA-page/" target="_blank"><img src="https://img.shields.io/badge/Project-Page-e8862a?logo=googlechrome&logoColor=white" alt="Project Page Badge"></a>
-    <a href="https://github.com/RuiHuangNUS/AeroManip-VLA"><img src="https://img.shields.io/github/stars/RuiHuangNUS/AeroManip-VLA?style=social&label=Code+Stars" alt="GitHub Stars Badge"></a>
-    <a href="https://www.youtube.com/watch?v=1uljytfGFI4" target="_blank"><img src="https://img.shields.io/badge/Watch%20Video-Youtube-red?logo=youtube" alt="YouTube Video Badge"></a>
-    <a href="https://www.bilibili.com/video/BV18Qad6oEY7" target="_blank"><img src="https://img.shields.io/badge/观看-Bilibili-pink?logo=bilibili&logoColor=white" alt="Bilibili Badge"></a>
-  </div>
-</div>
-
-- [Omni-IGN: Onboard Image-Goal Navigation for Drones with Omnidirectional Vision](https://arxiv.org/abs/2610.36968)
-- [MARS-Dragonfly: Agile and Robust Flight Control of Modular Aerial Robot Systems](https://arxiv.org/pdf/2604.05499)
-- Many Modules, One Virtual Quadrotor: Load-Aware Predictive Control for Agile Transport
-- [Stabilization of Nonlinear Systems with State-Dependent Representation: From Model-Based to Direct Data-Driven Control](https://arxiv.org/pdf/2510.16451)
-
-
 
 # Honors and Awards
 - *2024.04* Outstanding Graduate of Jiangsu Province. 

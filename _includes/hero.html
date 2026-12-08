@@ -12,6 +12,7 @@
         {% if author.bio %}<span><i class="fas fa-university" aria-hidden="true"></i>{{ author.bio }}</span>{% endif %}
         {% if author.location %}<span><i class="fas fa-map-marker-alt" aria-hidden="true"></i>{{ author.location }}</span>{% endif %}
       </p>
+      <div class="hero-intro">{{ intro }}</div>
       {% if author.interests %}
       <ul class="hero-tags">
         {% for topic in author.interests %}<li>{{ topic }}</li>{% endfor %}
@@ -24,7 +25,6 @@
         {% if author.linkedin %}<a class="btn" href="https://www.linkedin.com/in/{{ author.linkedin }}"><i class="fab fa-linkedin" aria-hidden="true"></i>LinkedIn</a>{% endif %}
         {% if author.youtube %}<a class="btn" href="https://www.youtube.com/{{ author.youtube }}"><i class="fab fa-youtube" aria-hidden="true"></i>YouTube</a>{% endif %}
       </div>
-      <div class="hero-intro">{{ intro }}</div>
     </div>
     {% if author.avatar %}
     <div class="hero-photo"><img src="{{ author.avatar }}" alt="{{ author.name }}" width="300" height="300"></div>
