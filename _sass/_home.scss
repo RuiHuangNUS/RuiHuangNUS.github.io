@@ -585,6 +585,29 @@ main {
   }
 }
 
+/* sub-headings inside a section, e.g. First-Author / Co-Authored Papers */
+.section h2 {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin: 2.2rem 0 .4rem;
+  color: $ink;
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: -.01em;
+
+  &::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: $line;
+  }
+}
+
+.section h1 + h2 {
+  margin-top: .4rem;
+}
+
 /* the newest entry of a section gets a filled dot */
 .section h1 + .timeline > li:first-child::before {
   background: $accent;

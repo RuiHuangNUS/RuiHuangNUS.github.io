@@ -22,6 +22,7 @@ redirect_from:
 
 # News
 - *2026.09* Our paper titled ["AeroManip-VLA: Scalable Vision-Language-Action Learning for Aerial Manipulation with RL-Generated Demonstrations"](https://arxiv.org/abs/2609.36915) is now on arXiv. Check out the [project page](https://ruihuangnus.github.io/AeroManip-VLA-page/) for demo videos of every task!
+- *2026.06* Our paper titled ["AION: Aerial Indoor Object-Goal Navigation Using Dual-Policy Reinforcement Learning"](https://arxiv.org/pdf/2601.15614) has been accepted by <strong>IROS 2026</strong>!
 - *2026.02* Our paper titled ["TransforMARS: Fault-Tolerant Self-Reconfiguration for Arbitrarily Shaped Modular Aerial Robot Systems"](https://arxiv.org/pdf/2509.14025) and ["AERO-MPPI: Anchor-Guided Ensemble Trajectory Optimization for Agile Mapless Drone Navigation"](https://arxiv.org/pdf/2509.17340) have been accepted by <strong>ICRA 2026</strong>. See you in Vienna, Austria!!
 - *2025.10* Our <strong>Modular Flyer</strong> team was awarded the [<strong>Rising Star Award</strong>](https://cde.nus.edu.sg/ece/news/rising-star-award-in-the-low-altitude-economy-innovation-challenge/) in Hangzhou in October 2025 by <strong>MEITUAN@IROS 2025</strong>.
 - *2025.09* Our paper titled ["MARS2: Enabling Agile and Robust Flight in Modular Aerial Robot Systems"](https://nus-core.github.io/assets/standalone/MARS2/index.html) has been accepted by <strong>IROS Workshop 2025</strong>. We will participate in the [IROS Workshop on Challenges and Application Prospects for Reconfigurable Modular Robots](https://sites.google.com/view/reconfigurable-robots-workshop/home) in Hangzhou in October 2025, where we will present the latest progress of our MARS project.
@@ -33,6 +34,8 @@ redirect_from:
 {: .timeline}
 
 # Publications
+
+## First-Author Papers
 
 <!-- Paper 6: ICRA2026 -->
 <div class='paper-box'>
@@ -47,43 +50,6 @@ redirect_from:
     <br><strong>Rui Huang</strong>, Zhiyu Gao, Siyu Tang, Jialin Zhang, Lei He, Ziqian Zhang, Lin Zhao.
   </div>
 </div>
-
-<!-- Paper 5: ICRA2026 -->
-<div class='paper-box'>
-  <div class='paper-box-image'>
-    <div>
-      <div class="badge">ICRA 2026</div>
-      <video src='images/media/AERO-MPPI.mp4' poster='images/media/AERO-MPPI.jpg' aria-label="AERO-MPPI demo video" autoplay loop muted playsinline></video>
-    </div>
-  </div>
-  <div class='paper-box-text'>
-    <a href="https://arxiv.org/pdf/2509.17340">AERO-MPPI: Anchor-Guided Ensemble Trajectory Optimization for Agile Mapless Drone Navigation</a> 2026 International Conference on Robotics and Automation (ICRA 2026).
-    <br>Xin Chen, <strong>Rui Huang</strong>, Longbin Tang, Lin Zhao
-    <br>
-    <a href="https://github.com/XinChen-stars/AERO_MPPI"><img src="https://img.shields.io/github/stars/XinChen-stars/AERO_MPPI?style=social&label=Code+Stars" alt="GitHub Stars Badge"></a>
-    <a href="https://www.youtube.com/watch?v=Ao7u16MGATU" target="_blank"><img src="https://img.shields.io/badge/Watch%20Video-Youtube-red?logo=youtube" alt="YouTube Video Badge"></a>
-    <a href="https://www.bilibili.com/video/BV1wSAwzBEZU" target="_blank"><img src="https://img.shields.io/badge/观看-Bilibili-pink?logo=bilibili&logoColor=white" alt="Bilibili Badge"></a>
-  </div>
-</div>
-
-<!-- Paper 4: RAL -->
-<div class='paper-box'>
-  <div class='paper-box-image'>
-    <div>
-      <div class="badge">RAL 2026</div>
-      <video src='images/media/SIGN.mp4' poster='images/media/SIGN.jpg' aria-label="SIGN demo video" autoplay loop muted playsinline></video>
-    </div>
-  </div>
-  <div class='paper-box-text'>
-    <a href="https://arxiv.org/abs/2508.12394">SIGN: Safety-Aware Image-Goal Navigation for Autonomous Drones via Reinforcement Learning</a> IEEE Robotics and Automation Letters (RA-L).
-    <br>Zichen Yan, <strong>Rui Huang</strong>, Lei He, Shao Guo and Lin Zhao.
-    <br>
-    <a href="https://github.com/Zichen-Yan/SIGN"><img src="https://img.shields.io/github/stars/Zichen-Yan/SIGN?style=social&label=Code+Stars" alt="GitHub Stars Badge"></a>
-    <a href="https://www.youtube.com/watch?v=86hjDQnQ83Q" target="_blank"><img src="https://img.shields.io/badge/Watch%20Video-Youtube-red?logo=youtube" alt="YouTube Video Badge"></a>
-    <a href="https://www.bilibili.com/video/BV1gs69BTEKo" target="_blank"><img src="https://img.shields.io/badge/观看-Bilibili-pink?logo=bilibili&logoColor=white" alt="Bilibili Badge"></a>
-  </div>
-</div>
-
 
 <!-- Paper 4: IROS2025 Workshop -->
 <div class='paper-box'>
@@ -136,6 +102,62 @@ redirect_from:
   </div>
 </div>
 
+## Co-Authored Papers
+
+<!-- Paper 7: IROS2026 -->
+<div class='paper-box'>
+  <div class='paper-box-image'>
+    <div>
+      <div class="badge">IROS 2026</div>
+      <video src='images/media/AION.mp4' poster='images/media/AION.jpg' aria-label="AION demo video" autoplay loop muted playsinline></video>
+    </div>
+  </div>
+  <div class='paper-box-text'>
+    <a href="https://arxiv.org/pdf/2601.15614">AION: Aerial Indoor Object-Goal Navigation Using Dual-Policy Reinforcement Learning</a> 2026 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS 2026).
+    <br>Zichen Yan, Yuchen Hou, Shenao Wang, Yichao Gao, <strong>Rui Huang</strong>, Lin Zhao.
+    <br>
+    <a href="https://github.com/Zichen-Yan/AION"><img src="https://img.shields.io/github/stars/Zichen-Yan/AION?style=social&label=Code+Stars" alt="GitHub Stars Badge"></a>
+    <a href="https://youtu.be/TgsUm6bb7zg" target="_blank"><img src="https://img.shields.io/badge/Watch%20Video-Youtube-red?logo=youtube" alt="YouTube Video Badge"></a>
+    <a href="https://www.bilibili.com/video/BV1coj86eEWF" target="_blank"><img src="https://img.shields.io/badge/观看-Bilibili-pink?logo=bilibili&logoColor=white" alt="Bilibili Badge"></a>
+  </div>
+</div>
+
+<!-- Paper 5: ICRA2026 -->
+<div class='paper-box'>
+  <div class='paper-box-image'>
+    <div>
+      <div class="badge">ICRA 2026</div>
+      <video src='images/media/AERO-MPPI.mp4' poster='images/media/AERO-MPPI.jpg' aria-label="AERO-MPPI demo video" autoplay loop muted playsinline></video>
+    </div>
+  </div>
+  <div class='paper-box-text'>
+    <a href="https://arxiv.org/pdf/2509.17340">AERO-MPPI: Anchor-Guided Ensemble Trajectory Optimization for Agile Mapless Drone Navigation</a> 2026 International Conference on Robotics and Automation (ICRA 2026).
+    <br>Xin Chen, <strong>Rui Huang</strong>, Longbin Tang, Lin Zhao
+    <br>
+    <a href="https://github.com/XinChen-stars/AERO_MPPI"><img src="https://img.shields.io/github/stars/XinChen-stars/AERO_MPPI?style=social&label=Code+Stars" alt="GitHub Stars Badge"></a>
+    <a href="https://www.youtube.com/watch?v=Ao7u16MGATU" target="_blank"><img src="https://img.shields.io/badge/Watch%20Video-Youtube-red?logo=youtube" alt="YouTube Video Badge"></a>
+    <a href="https://www.bilibili.com/video/BV1wSAwzBEZU" target="_blank"><img src="https://img.shields.io/badge/观看-Bilibili-pink?logo=bilibili&logoColor=white" alt="Bilibili Badge"></a>
+  </div>
+</div>
+
+<!-- Paper 4: RAL -->
+<div class='paper-box'>
+  <div class='paper-box-image'>
+    <div>
+      <div class="badge">RAL 2026</div>
+      <video src='images/media/SIGN.mp4' poster='images/media/SIGN.jpg' aria-label="SIGN demo video" autoplay loop muted playsinline></video>
+    </div>
+  </div>
+  <div class='paper-box-text'>
+    <a href="https://arxiv.org/abs/2508.12394">SIGN: Safety-Aware Image-Goal Navigation for Autonomous Drones via Reinforcement Learning</a> IEEE Robotics and Automation Letters (RA-L).
+    <br>Zichen Yan, <strong>Rui Huang</strong>, Lei He, Shao Guo and Lin Zhao.
+    <br>
+    <a href="https://github.com/Zichen-Yan/SIGN"><img src="https://img.shields.io/github/stars/Zichen-Yan/SIGN?style=social&label=Code+Stars" alt="GitHub Stars Badge"></a>
+    <a href="https://www.youtube.com/watch?v=86hjDQnQ83Q" target="_blank"><img src="https://img.shields.io/badge/Watch%20Video-Youtube-red?logo=youtube" alt="YouTube Video Badge"></a>
+    <a href="https://www.bilibili.com/video/BV1gs69BTEKo" target="_blank"><img src="https://img.shields.io/badge/观看-Bilibili-pink?logo=bilibili&logoColor=white" alt="Bilibili Badge"></a>
+  </div>
+</div>
+
 # Under Review
 
 <!-- Under Review: AeroManip-VLA -->
@@ -158,13 +180,10 @@ redirect_from:
   </div>
 </div>
 
-- [Stabilization of Nonlinear Systems with State-Dependent Representation: From Model-Based to Direct Data-Driven Control](https://arxiv.org/pdf/2510.16451)
-
-- [AION: Aerial Indoor Object-Goal Navigation Using Dual-Policy Reinforcement Learning](https://arxiv.org/pdf/2601.15614)
-
-- [Agile Modular Aerial Robot Load Transport with Arbitrary Configurations](https://arxiv.org/)
-
+- [Omni-IGN: Onboard Image-Goal Navigation for Drones with Omnidirectional Vision](https://arxiv.org/abs/2610.36968)
 - [MARS-Dragonfly: Agile and Robust Flight Control of Modular Aerial Robot Systems](https://arxiv.org/pdf/2604.05499)
+- Many Modules, One Virtual Quadrotor: Load-Aware Predictive Control for Agile Transport
+- [Stabilization of Nonlinear Systems with State-Dependent Representation: From Model-Based to Direct Data-Driven Control](https://arxiv.org/pdf/2510.16451)
 
 
 
