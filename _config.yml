@@ -8,6 +8,12 @@
 # Site Settings
 title                    : "Rui Huang"
 description              : "Doctoral student at NUS ECE, focusing on robotics, embodied AI"
+
+# Optional link shown above your name on the homepage; delete these three lines to hide it
+highlight:
+  label                  : "AeroManip-VLA preprint and project page"
+  url                    : "https://ruihuangnus.github.io/AeroManip-VLA-page/"
+
 repository               : "RuiHuangNUS/ruihuang.github.io"
 google_scholar_stats_use_cdn : true
 
@@ -25,6 +31,7 @@ author:
   avatar           : "images/ruihuang.jpg"
   bio              : "National University of Singapore"
   location         : "Singapore"
+  interests        : ["Aerial robotics", "Modular aerial robots", "Embodied AI", "Vision-language-action models"]
   employer         :
   pubmed           : 
   googlescholar    : "https://scholar.google.com/citations?user=2K_0Vs8AAAAJ"

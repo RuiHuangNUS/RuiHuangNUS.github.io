@@ -20,25 +20,26 @@ redirect_from:
 <!-- My research interest includes robotics and XXX. I have published more than 100 papers at the top international AI conferences with total <a href='https://scholar.google.com/citations?user=DhtAFkwAAAAJ'>google scholar citations <strong><span id='total_cit'>260000+</span></strong></a> (You can also use google scholar badge <a href='https://scholar.google.com/citations?user=DhtAFkwAAAAJ'><img src="https://img.shields.io/endpoint?url={{ url | url_encode }}&logo=Google%20Scholar&labelColor=f6f6f6&color=9cf&style=flat&label=citations"></a>). -->
 
 
-# 🔥 News
-- *2026.09*: &nbsp;🎉🎉 Our paper titled ["AeroManip-VLA: Scalable Vision-Language-Action Learning for Aerial Manipulation with RL-Generated Demonstrations"](https://arxiv.org/abs/2609.36915) is now on arXiv. Check out the [project page](https://ruihuangnus.github.io/AeroManip-VLA-page/) for demo videos of every task!
-- *2026.02*: &nbsp;🎉🎉 Our paper titled ["TransforMARS: Fault-Tolerant Self-Reconfiguration for Arbitrarily Shaped Modular Aerial Robot Systems"](https://arxiv.org/pdf/2509.14025) and ["AERO-MPPI: Anchor-Guided Ensemble Trajectory Optimization for Agile Mapless Drone Navigation"](https://arxiv.org/pdf/2509.17340) have been accepted by <strong>ICRA 2026</strong>. See you in Vienna, Austria!!
-- *2025.10*: &nbsp;🎉🎉 Our <strong>Modular Flyer</strong> team was awarded the [<strong>Rising Star Award</strong>](https://cde.nus.edu.sg/ece/news/rising-star-award-in-the-low-altitude-economy-innovation-challenge/) in Hangzhou in October 2025 by <strong>MEITUAN@IROS 2025</strong>.
-- *2025.09*: &nbsp;🎉🎉 Our paper titled ["MARS2: Enabling Agile and Robust Flight in Modular Aerial Robot Systems"](https://nus-core.github.io/assets/standalone/MARS2/index.html) has been accepted by <strong>IROS Workshop 2025</strong>. We will participate in the [IROS Workshop on Challenges and Application Prospects for Reconfigurable Modular Robots](https://sites.google.com/view/reconfigurable-robots-workshop/home) in Hangzhou in October 2025, where we will present the latest progress of our MARS project.
-- *2025.08*: &nbsp;🎉🎉 We will participate in the [Workshop on Advanced Aerial Robotics](http://www.dragon.t.u-tokyo.ac.jp/all-events/workshop-aar-2025/) at the University of Tokyo in October 2025, where we will present the latest progress of our MARS project.
-- *2025.06*: &nbsp;🎉🎉 Our paper titled ["MARS-FTCP: Robust Fault-Tolerant Control and Agile Trajectory Planning for Modular Aerial Robot Systems"](https://arxiv.org/abs/2503.09351) has been accepted by <strong>IROS 2025</strong>. See you in Hangzhou, China! 
-- *2025.04*: &nbsp;🎉🎉 Our team won the Judge’s Commendation Award in the Singapore Amazing Flying Machine Competition Category E: Drone Swarm Search and Rescue.
-- *2025.01*: &nbsp;🎉🎉 Our paper titled ["Robust Self-Reconfiguration for Fault-Tolerant Control of Modular Aerial Robot Systems"](https://arxiv.org/abs/2503.09376) has been accepted by <strong>ICRA 2025</strong>! 
-- *2025.01*: &nbsp;🎉🎉 I’m happy to share that I’ve started my Doctor of Philosophy - PhD at National University of Singapore! 
+# News
+- *2026.09* Our paper titled ["AeroManip-VLA: Scalable Vision-Language-Action Learning for Aerial Manipulation with RL-Generated Demonstrations"](https://arxiv.org/abs/2609.36915) is now on arXiv. Check out the [project page](https://ruihuangnus.github.io/AeroManip-VLA-page/) for demo videos of every task!
+- *2026.02* Our paper titled ["TransforMARS: Fault-Tolerant Self-Reconfiguration for Arbitrarily Shaped Modular Aerial Robot Systems"](https://arxiv.org/pdf/2509.14025) and ["AERO-MPPI: Anchor-Guided Ensemble Trajectory Optimization for Agile Mapless Drone Navigation"](https://arxiv.org/pdf/2509.17340) have been accepted by <strong>ICRA 2026</strong>. See you in Vienna, Austria!!
+- *2025.10* Our <strong>Modular Flyer</strong> team was awarded the [<strong>Rising Star Award</strong>](https://cde.nus.edu.sg/ece/news/rising-star-award-in-the-low-altitude-economy-innovation-challenge/) in Hangzhou in October 2025 by <strong>MEITUAN@IROS 2025</strong>.
+- *2025.09* Our paper titled ["MARS2: Enabling Agile and Robust Flight in Modular Aerial Robot Systems"](https://nus-core.github.io/assets/standalone/MARS2/index.html) has been accepted by <strong>IROS Workshop 2025</strong>. We will participate in the [IROS Workshop on Challenges and Application Prospects for Reconfigurable Modular Robots](https://sites.google.com/view/reconfigurable-robots-workshop/home) in Hangzhou in October 2025, where we will present the latest progress of our MARS project.
+- *2025.08* We will participate in the [Workshop on Advanced Aerial Robotics](http://www.dragon.t.u-tokyo.ac.jp/all-events/workshop-aar-2025/) at the University of Tokyo in October 2025, where we will present the latest progress of our MARS project.
+- *2025.06* Our paper titled ["MARS-FTCP: Robust Fault-Tolerant Control and Agile Trajectory Planning for Modular Aerial Robot Systems"](https://arxiv.org/abs/2503.09351) has been accepted by <strong>IROS 2025</strong>. See you in Hangzhou, China! 
+- *2025.04* Our team won the Judge’s Commendation Award in the Singapore Amazing Flying Machine Competition Category E: Drone Swarm Search and Rescue.
+- *2025.01* Our paper titled ["Robust Self-Reconfiguration for Fault-Tolerant Control of Modular Aerial Robot Systems"](https://arxiv.org/abs/2503.09376) has been accepted by <strong>ICRA 2025</strong>! 
+- *2025.01* I’m happy to share that I’ve started my Doctor of Philosophy - PhD at National University of Singapore!
+{: .timeline}
 
-# 📝 Publications
+# Publications
 
 <!-- Paper 6: ICRA2026 -->
 <div class='paper-box'>
   <div class='paper-box-image'>
     <div>
       <div class="badge">ICRA 2026</div>
-      <img src='images/TransforMARS.gif' alt="sym" width="100%">
+      <video src='images/media/TransforMARS.mp4' poster='images/media/TransforMARS.jpg' aria-label="TransforMARS demo video" autoplay loop muted playsinline></video>
     </div>
   </div>
   <div class='paper-box-text'>
@@ -52,7 +53,7 @@ redirect_from:
   <div class='paper-box-image'>
     <div>
       <div class="badge">ICRA 2026</div>
-      <img src='images/AERO-MPPI.gif' alt="sym" width="100%">
+      <video src='images/media/AERO-MPPI.mp4' poster='images/media/AERO-MPPI.jpg' aria-label="AERO-MPPI demo video" autoplay loop muted playsinline></video>
     </div>
   </div>
   <div class='paper-box-text'>
@@ -70,7 +71,7 @@ redirect_from:
   <div class='paper-box-image'>
     <div>
       <div class="badge">RAL 2026</div>
-      <img src='images/SIGN.gif' alt="sym" width="100%">
+      <video src='images/media/SIGN.mp4' poster='images/media/SIGN.jpg' aria-label="SIGN demo video" autoplay loop muted playsinline></video>
     </div>
   </div>
   <div class='paper-box-text'>
@@ -89,7 +90,7 @@ redirect_from:
   <div class='paper-box-image'>
     <div>
       <div class="badge">IROS Workshop 2025</div>
-      <img src='images/MARS2.gif' alt="sym" width="100%">
+      <video src='images/media/MARS2.mp4' poster='images/media/MARS2.jpg' aria-label="MARS2 demo video" autoplay loop muted playsinline></video>
     </div>
   </div>
   <div class='paper-box-text'>
@@ -103,7 +104,7 @@ redirect_from:
   <div class='paper-box-image'>
     <div>
       <div class="badge">IROS 2025</div>
-      <img src='images/MARS_FTCP.gif' alt="sym" width="100%">
+      <video src='images/media/MARS_FTCP.mp4' poster='images/media/MARS_FTCP.jpg' aria-label="MARS_FTCP demo video" autoplay loop muted playsinline></video>
     </div>
   </div>
   <div class='paper-box-text'>
@@ -122,7 +123,7 @@ redirect_from:
   <div class='paper-box-image'>
     <div>
       <div class="badge">ICRA 2025</div>
-      <img src='images/MARS_Reconfig_3x2_full_track.gif' alt="sym" width="100%">
+      <video src='images/media/MARS_Reconfig_3x2_full_track.mp4' poster='images/media/MARS_Reconfig_3x2_full_track.jpg' aria-label="MARS_Reconfig_3x2_full_track demo video" autoplay loop muted playsinline></video>
     </div>
   </div>
   <div class='paper-box-text'>
@@ -135,22 +136,14 @@ redirect_from:
   </div>
 </div>
 
-<!-- Paper 1：CJA -->
-<div class='paper-box'>
-  <div class='paper-box-text'>
-    <a href="https://doi.org/10.1016/j.cja.2024.07.005">Adaptive configuration control of combined UAVs based on leader-wingman mode.</a> 2025 Chinese Journal of Aeronautics.
-    <br><strong>Rui Huang</strong>, Hanlin Sheng, Qian Chen, Ziting Ran, Zhen Xue, Jiacheng Li, Tong Liu.
-  </div>
-</div>
-
-# 📝 Under Review
+# Under Review
 
 <!-- Under Review: AeroManip-VLA -->
 <div class='paper-box'>
   <div class='paper-box-image'>
     <div>
       <div class="badge">arXiv 2026</div>
-      <img src='images/AeroManip-VLA.gif' alt="sym" width="100%">
+      <video src='images/media/AeroManip-VLA.mp4' poster='images/media/AeroManip-VLA.jpg' aria-label="AeroManip-VLA demo video" autoplay loop muted playsinline></video>
     </div>
   </div>
   <div class='paper-box-text'>
@@ -175,12 +168,13 @@ redirect_from:
 
 
 
-# 🎖 Honors and Awards
+# Honors and Awards
 - *2024.04* Outstanding Graduate of Jiangsu Province. 
 - *2023.10* National Scholarship.
 - *2022.10* Conprofe Scholarship.
+{: .timeline}
 
-# 🎖 Competitions
+# Competitions
 - *2025.10* [Low-Altitude Economy Innovation Challenge](https://cde.nus.edu.sg/ece/news/rising-star-award-in-the-low-altitude-economy-innovation-challenge/), MEITUAN@IROS 2025 - Rising Star Award
 - *2025.04*	Singapore Amazing Flying Machine Competition Category E: Drone Swarm Search and Rescue, Judge’s Commendation Award.
 - *2023.08*	The 9th Graduate Future Flight Vehicle Innovation Competition in China, Second prize (Team leader)
@@ -188,21 +182,18 @@ redirect_from:
 - *2021.06* The 7th AVIC Cup international UAV Innovation grand prix - runner-up
 - *2021.05* National, international aircraft design challenge in China - Third Prize
 - *2020.08* [The 15th national university student intelligent vehicle competition in China](https://newsweb.nuaa.edu.cn/2020/0827/c738a213157/pagem.htm) - First Prize (First time our university has won the award, Team leader).
+{: .timeline}
 
-<div style="display: flex; flex-direction: row; gap: 10px; margin-top: 10px;">
-  <img src="images/competition_car.gif" alt="Car Competition GIF 1" style="flex: 1; max-width: 32%; height: 300px; object-fit: cover;">
-  <img src="images/competition_intelligent_vehicle.gif" alt="Car Competition GIF 2" style="flex: 1; max-width: 32%; height: 300px; object-fit: cover;">
-  <img src="images/competition_intelligent_vehicle_obstacle.gif" alt="Car Competition GIF 3" style="flex: 1; max-width: 32%; height: 300px; object-fit: cover;">
+<div class="media-row">
+  <video src='images/media/competition_car.mp4' poster='images/media/competition_car.jpg' aria-label="competition car" autoplay loop muted playsinline></video>
+  <video src='images/media/competition_intelligent_vehicle.mp4' poster='images/media/competition_intelligent_vehicle.jpg' aria-label="competition intelligent vehicle" autoplay loop muted playsinline></video>
+  <video src='images/media/competition_intelligent_vehicle_obstacle.mp4' poster='images/media/competition_intelligent_vehicle_obstacle.jpg' aria-label="competition intelligent vehicle obstacle" autoplay loop muted playsinline></video>
 </div>
 
 - *2020.06* Baidu Inc. [Crowd counting detection](https://aistudio.baidu.com/competition/detail/37/0/leaderboard) and [Traffic light detection](https://aistudio.baidu.com/competition/detail/38/0/leaderboard) - Champion (1/253, Team leader)
 - *2019.08* The 12th national university student social practice and science contest on energy saving & emission reduction in China - Third Prize
+{: .timeline}
 
-# 📖 Educations
-- *2025.01 - Present*, Ph.D in Electrical and Computer Engineering, National University of Singapore (NUS).
-
-<h2 style="text-align: center; margin-top: 2rem;">🙌 Thanks for visiting!</h2>
-
-<div style="max-width: 400px; margin: 0 auto;">
-<script type="text/javascript" id="clustrmaps" src="//clustrmaps.com/map_v2.js?d=SZ_zLv2PrWp34aoHrDp9xmke1oLrRR_9WWHyL8-0xX8&cl=ffffff&w=a"></script>
-</div>
+# Educations
+- *2025.01 - Present* Ph.D in Electrical and Computer Engineering, National University of Singapore (NUS).
+{: .timeline}

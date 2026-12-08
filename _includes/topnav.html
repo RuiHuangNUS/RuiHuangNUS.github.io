@@ -1,0 +1,9 @@
+<nav class="topnav" id="topnav">
+  <div class="container topnav-inner">
+    <a class="brand" href="#about-me">{{ site.title }}<span>.</span></a>
+    <button class="navtoggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="navlinks"><i class="fas fa-bars" aria-hidden="true"></i></button>
+    <div class="navlinks" id="navlinks">
+      {% for link in site.data.navigation.main %}<a href="{{ link.url | remove_first: '/' }}">{{ link.title }}</a>{% endfor %}
+    </div>
+  </div>
+</nav>

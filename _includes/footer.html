@@ -1,0 +1,15 @@
+{% assign author = site.author %}
+<footer class="footer">
+  <div class="container">
+    <p class="footer-title">🙌 Thanks for visiting!</p>
+    <p class="footer-links">
+      {% if author.email %}<a href="mailto:{{ author.email }}"><i class="fas fa-envelope" aria-hidden="true"></i> {{ author.email }}</a>{% endif %}
+      {% if author.github %}<a href="https://github.com/{{ author.github }}"><i class="fab fa-github" aria-hidden="true"></i> {{ author.github }}</a>{% endif %}
+      {% if author.googlescholar %}<a href="{{ author.googlescholar }}"><i class="ai ai-google-scholar" aria-hidden="true"></i> Google Scholar</a>{% endif %}
+    </p>
+    <div class="footer-map">
+      <script type="text/javascript" id="clustrmaps" src="//clustrmaps.com/map_v2.js?d=SZ_zLv2PrWp34aoHrDp9xmke1oLrRR_9WWHyL8-0xX8&cl=ffffff&w=a"></script>
+    </div>
+    <p class="footer-note">&copy; {{ site.time | date: '%Y' }} {{ author.name }}</p>
+  </div>
+</footer>

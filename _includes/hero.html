@@ -1,0 +1,33 @@
+{% assign author = site.author %}
+<header class="hero">
+  <div class="hero-bg" aria-hidden="true"></div>
+  <div class="container hero-inner">
+    <div class="hero-text">
+      {% if site.highlight %}
+      <a class="hero-pill" href="{{ site.highlight.url }}"><span class="dot"></span><b>New</b> {{ site.highlight.label }} <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+      {% endif %}
+      <h1 class="hero-name">{{ author.name }}</h1>
+      <p class="hero-role">{{ site.description }}</p>
+      <p class="hero-meta">
+        {% if author.bio %}<span><i class="fas fa-university" aria-hidden="true"></i>{{ author.bio }}</span>{% endif %}
+        {% if author.location %}<span><i class="fas fa-map-marker-alt" aria-hidden="true"></i>{{ author.location }}</span>{% endif %}
+      </p>
+      {% if author.interests %}
+      <ul class="hero-tags">
+        {% for topic in author.interests %}<li>{{ topic }}</li>{% endfor %}
+      </ul>
+      {% endif %}
+      <div class="hero-links">
+        {% if author.email %}<a class="btn btn-primary" href="mailto:{{ author.email }}"><i class="fas fa-envelope" aria-hidden="true"></i>Email</a>{% endif %}
+        {% if author.googlescholar %}<a class="btn" href="{{ author.googlescholar }}"><i class="ai ai-google-scholar" aria-hidden="true"></i>Google Scholar</a>{% endif %}
+        {% if author.github %}<a class="btn" href="https://github.com/{{ author.github }}"><i class="fab fa-github" aria-hidden="true"></i>GitHub</a>{% endif %}
+        {% if author.linkedin %}<a class="btn" href="https://www.linkedin.com/in/{{ author.linkedin }}"><i class="fab fa-linkedin" aria-hidden="true"></i>LinkedIn</a>{% endif %}
+        {% if author.youtube %}<a class="btn" href="https://www.youtube.com/{{ author.youtube }}"><i class="fab fa-youtube" aria-hidden="true"></i>YouTube</a>{% endif %}
+      </div>
+      <div class="hero-intro">{{ intro }}</div>
+    </div>
+    {% if author.avatar %}
+    <div class="hero-photo"><img src="{{ author.avatar }}" alt="{{ author.name }}" width="300" height="300"></div>
+    {% endif %}
+  </div>
+</header>
