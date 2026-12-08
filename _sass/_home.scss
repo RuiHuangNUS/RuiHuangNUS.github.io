@@ -591,6 +591,28 @@ main {
   box-shadow: 0 0 0 4px rgba(232, 134, 42, .2);
 }
 
+/* room for date ranges such as "2021.09 - 2024.06" on one line */
+$wide-extra: 3.6rem;
+
+.timeline--wide {
+  &::before {
+    left: $rail + $wide-extra;
+  }
+
+  li {
+    padding-left: $text-col + $wide-extra;
+
+    &::before {
+      left: $rail + $wide-extra;
+    }
+  }
+
+  li > em:first-child {
+    width: $date-col + $wide-extra;
+    white-space: nowrap;
+  }
+}
+
 .media-row {
   position: relative;
   display: grid;

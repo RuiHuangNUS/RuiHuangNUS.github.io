@@ -196,4 +196,6 @@ redirect_from:
 
 # Educations
 - *2025.01 - Present* Ph.D in Electrical and Computer Engineering, National University of Singapore (NUS).
-{: .timeline}
+- *2021.09 - 2024.06* M.Eng. in Aeronautical and Astronautical Science and Technology, Nanjing University of Aeronautics and Astronautics (NUAA).
+- *2017.09 - 2021.06* B.Eng. in Aircraft Power Engineering, Nanjing University of Aeronautics and Astronautics (NUAA).
+{: .timeline .timeline--wide}
