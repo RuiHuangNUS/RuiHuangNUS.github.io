@@ -31,7 +31,7 @@ author:
   avatar           : "images/ruihuang.jpg"
   bio              : "National University of Singapore"
   location         : "Singapore"
-  interests        : ["Robot learning", "Vision-language-action models", "Reinforcement learning", "Sim-to-real", "Aerial robotics"]
+  interests        : ["Robot learning", "Robot manipulation", "Vision-language-action models", "Reinforcement learning", "Sim-to-real", "Aerial robotics"]
   employer         :
   pubmed           : 
   googlescholar    : "https://scholar.google.com/citations?user=2K_0Vs8AAAAJ"

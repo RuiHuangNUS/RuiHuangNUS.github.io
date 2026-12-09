@@ -80,9 +80,11 @@ I work on **robot learning**: vision-language-action (VLA) models, reinforcement
   </div>
 </div>
 
+- {: #paper-aerowam} [AeroWAM: Progress-Aware World Action Model for Long-Horizon Aerial Vision-Language Navigation](https://arxiv.org/abs/2612.12981)
 - {: #paper-omni-ign} [Omni-IGN: Onboard Image-Goal Navigation for Drones with Omnidirectional Vision](https://arxiv.org/abs/2610.36968)
 - {: #paper-mars-dragonfly} [MARS-Dragonfly: Agile and Robust Flight Control of Modular Aerial Robot Systems](https://arxiv.org/pdf/2604.05499)
 - Many Modules, One Virtual Quadrotor: Load-Aware Predictive Control for Agile Transport
+- Adapting on the Fly: Data-Driven Switching Control for Quadrotors under Unknown Changes in Dynamics
 - [Stabilization of Nonlinear Systems with State-Dependent Representation: From Model-Based to Direct Data-Driven Control](https://arxiv.org/pdf/2510.16451)
 
 # Publications
@@ -100,6 +102,9 @@ I work on **robot learning**: vision-language-action (VLA) models, reinforcement
   <div class='paper-box-text'>
     <a href="https://arxiv.org/pdf/2509.14025">TransforMARS: Fault-Tolerant Self-Reconfiguration for Arbitrarily Shaped Modular Aerial Robot Systems</a> 2026 International Conference on Robotics and Automation (ICRA 2026).
     <br><strong>Rui Huang</strong>, Zhiyu Gao, Siyu Tang, Jialin Zhang, Lei He, Ziqian Zhang, Lin Zhao.
+    <br>
+    <a href="https://github.com/RuiHuangNUS/TransforMARS"><img src="https://img.shields.io/github/stars/RuiHuangNUS/TransforMARS?style=social&label=Code+Stars" alt="GitHub Stars Badge"></a>
+    <a href="https://www.bilibili.com/video/BV1P4Vh6AEaL" target="_blank"><img src="https://img.shields.io/badge/观看-Bilibili-pink?logo=bilibili&logoColor=white" alt="Bilibili Badge"></a>
   </div>
 </div>
 
