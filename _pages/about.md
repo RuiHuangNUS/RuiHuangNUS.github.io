@@ -119,6 +119,8 @@ I work on **robot learning**: vision-language-action (VLA) models, reinforcement
   <div class='paper-box-text'>
     <a href="https://nus-core.github.io/assets/standalone/MARS2/index.html">MARS2: Enabling Agile and Robust Flight in Modular Aerial Robot Systems</a> 2025 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), Workshop on Challenges and Application Prospects for Reconfigurable Modular Robots
     <br><strong>Rui Huang</strong>, Zhiqian Cai, Siyu Tang, Jialin Zhang, Zhenyu Zhang and Lin Zhao.
+    <br>
+    <a href="https://nus-core.github.io/assets/standalone/MARS2/index.html" target="_blank"><img src="https://img.shields.io/badge/Project-Page-e8862a?logo=googlechrome&logoColor=white" alt="Project Page Badge"></a>
   </div>
 </div>
 
