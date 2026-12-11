@@ -227,10 +227,10 @@ I work on **robot learning**: vision-language-action (VLA) models, reinforcement
 - *2025.10* [Low-Altitude Economy Innovation Challenge](https://cde.nus.edu.sg/ece/news/rising-star-award-in-the-low-altitude-economy-innovation-challenge/), MEITUAN@IROS 2025 - Rising Star Award
 - *2025.04*	Singapore Amazing Flying Machine Competition Category E: Drone Swarm Search and Rescue, Judge’s Commendation Award.
 - *2023.08*	The 9th Graduate Future Flight Vehicle Innovation Competition in China, Second prize (Team leader)
-- *2023.06*	[Air Force Aviation Creative Challenge](https://news.qq.com/rain/a/20231103A01LI400) - First Prize (0.6%), Second prize
+- *2023.06*	Air Force Aviation Creative Challenge - First Prize (0.6%), Second prize
 - *2021.06* The 7th AVIC Cup international UAV Innovation grand prix - runner-up
 - *2021.05* National, international aircraft design challenge in China - Third Prize
-- *2020.08* [The 15th national university student intelligent vehicle competition in China](https://newsweb.nuaa.edu.cn/2020/0827/c738a213157/pagem.htm) - First Prize (First time our university has won the award, Team leader).
+- *2020.08* [The 15th national university student intelligent vehicle competition in China](https://cepe.nuaa.edu.cn/2020/0827/c11911a213160/page.htm) - First Prize (First time our university has won the award, Team leader).
 {: .timeline}
 
 <div class="media-row">
